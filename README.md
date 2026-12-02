@@ -53,8 +53,36 @@ Uso React no front e transito entre Node.js, Python e Java no back, dependendo d
 
 ---
 
+### Estatísticas do GitHub
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=MatheusC0625&show_icons=true&theme=dark&hide_border=true"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusC0625&layout=compact&theme=dark&hide_border=true"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=MatheusC0625&theme=dark&hide_border=true"
+  />
+</p>
+
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MatheusC0625&color=blue&style=flat-square&label=Visitantes" alt="visitors" />
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"
+    width="100%"
+  />
 </p>
 
 <p align="center"><i>"Primeiro faça funcionar, depois faça funcionar bem."</i></p>
